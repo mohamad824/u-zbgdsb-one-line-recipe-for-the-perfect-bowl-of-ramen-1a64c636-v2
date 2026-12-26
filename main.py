@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY = "Simmer 800ml chicken-pork broth with 2cm ginger for 20min; tare 2tbsp soy, 1tbsp miso, 1tsp sesame; boil thin noodles 90s; top with chashu, egg, scallion; trick: pour 1tsp hot chili oil over egg."
+ENTRY = "Simmer 800ml pork-chicken broth with 2cm ginger 20min; whisk in tare 2tbsp soy,1tbsp miso,1tsp sesame; cook thin noodles 90s; top with chashu, scallion, corn; trick: crack raw egg into hot broth and swirl."
 
 out = Path("/output/entry.txt")
 out.parent.mkdir(parents=True, exist_ok=True)
